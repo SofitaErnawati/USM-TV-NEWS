@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistem Redaksi — News Generator</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="landingPage" class="landing-wrapper">
+  <header class="landing-topbar">
+    <div class="brand">
+      <img src="/static/logo usm tv.jpeg" alt="Logo Sistem" class="brand-img" style="mix-blend-mode: multiply;">
+      <div class="brand-name">USM TV<span></span></div>
+    </div>
+
+    <nav class="landing-nav d-none d-lg-flex">
+      <a href="#nav-about">Tentang Sistem</a>
+      <a href="#nav-profile">Profil Aplikasi</a>
+      <a href="#nav-goals">Tujuan Sistem </a>
+      <a href="#nav-flow">Alur Penggunaan</a>
+    </nav>
+
+    <button id="btnOpenLogin" class="btn-profile-login">
+      <i class="bi bi-person-circle"></i> Login Akses
+    </button>
+  </header>
+
+  <main class="landing-main-content">
+    
+    <div id="nav-about">
+      <div class="about-hero-card">
+        <div class="about-hero-glow"></div>
+        <div class="about-hero-inner">
+          <img src="/static/logo usm tv.jpeg" alt="Logo Sistem" class="about-logo" style="mix-blend-mode: multiply; background: #fff;">
+          <div>
+            <h2 class="about-hero-title">News Generator System</h2>
+            <p class="about-hero-sub">Sistem Informasi & Produksi Konten Headline Berita Otomatis</p>
+            <div class="about-badges">
+              <button class="about-badge trigger-login"><i class="bi bi-broadcast me-1"></i>Live Monitor</button>
+              <button class="about-badge trigger-login"><i class="bi bi-newspaper me-1"></i>RTX Generator</button>
+              <button class="about-badge trigger-login"><i class="bi bi-bar-chart me-1"></i>Statistik Real-time</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-5 mt-2">
+      
+      <div class="col-12">
+        <div class="clean-section">
+          <h5 class="clean-section-title"><i class="bi bi-question-circle-fill" style="color:var(--accent); background:rgba(30,60,114,.08)"></i>Apa itu News Aggregator System?</h5>
+          <p style="color:var(--text2); font-size:1rem; line-height:1.8; margin-bottom: 24px;">
+          Sistem ini adalah platform terpadu yang dirancang khusus untuk mendukung proses produksi dan pengelolaan berita. Sistem ini mengintegrasikan algoritma text processing untuk mempermudah penyeleksian konten berita, monitoring statistik, serta distribusi informasi secara otomatis dan terstruktur.
+          </p>
+          <ul class="about-list">
+            <li>
+              <div class="list-icon-wrap"><i class="bi bi-check2"></i></div>
+              <div><strong>RTX Generator</strong> — fitur redaksi yang digunakan untuk mengambil, memproses, dan menyusun headline berita secara otomatis dari berbagai portal publik melalui dashboard.</div>
+            </li>
+            <li>
+              <div class="list-icon-wrap"><i class="bi bi-check2"></i></div>
+              <div><strong>Dashboard Statistik</strong> — panel monitoring real-time yang menampilkan aktivitas, kecepatan update, dan performa setiap portal berita yang terdaftar.</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-12" id="nav-profile">
+        <div class="clean-section">
+          <div class="row align-items-center">
+            <div class="col-lg-8 col-md-7">
+              <h5 class="clean-section-title"><i class="bi bi-building" style="color:#a855f7; background:rgba(168,85,247,.1)"></i>Profil Aplikasi</h5>
+              <p style="color:var(--text2); font-size:1rem; line-height:1.8; margin-bottom:12px;">
+                Aplikasi ini dirancang sebagai sarana implementasi otomatisasi di bidang jurnalistik, penyiaran, dan produksi konten digital.
+              </p>
+              <p style="color:var(--text2); font-size:1rem; line-height:1.8; margin-bottom:0;">
+                Fungsi utamanya adalah mendukung kegiatan operasional siaran berita harian agar proses pengumpulan, pemfilteran, dan pengolahan informasi dapat dilakukan secara terpusat, cepat, dan akurat.
+              </p>
+            </div>
+            <div class="col-lg-4 col-md-5 d-flex justify-content-center mt-4 mt-md-0">
+              <img src="/static/logo usm tv.jpeg" alt="Logo Sistem" style="max-width: 100%; max-height: 180px; object-fit: contain; mix-blend-mode: multiply;">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12" id="nav-goals">
+        <div class="clean-section">
+          <h5 class="clean-section-title"><i class="bi bi-bullseye" style="color:#22c55e; background:rgba(34,197,94,.1)"></i>Tujuan Sistem</h5>
+          <div class="about-goal-grid mt-4">
+            <div class="about-goal-item">
+              <div class="about-goal-icon" style="background:#fff; color:#3a8ef6; box-shadow: 0 4px 15px rgba(0,0,0,.05);"><i class="bi bi-lightning-charge-fill"></i></div>
+              <div>
+                <div class="about-goal-title">Efisiensi Redaksi</div>
+                <div class="about-goal-desc">Mempercepat proses seleksi naskah running text untuk kebutuhan siaran digital.</div>
+              </div>
+            </div>
+            <div class="about-goal-item">
+              <div class="about-goal-icon" style="background:#fff; color:#22c55e; box-shadow: 0 4px 15px rgba(0,0,0,.05);"><i class="bi bi-graph-up-arrow"></i></div>
+              <div>
+                <div class="about-goal-title">Monitoring Terpusat</div>
+                <div class="about-goal-desc">Memantau kondisi & kecepatan update seluruh portal berita.</div>
+              </div>
+            </div>
+            <div class="about-goal-item">
+              <div class="about-goal-icon" style="background:#fff; color:#a855f7; box-shadow: 0 4px 15px rgba(0,0,0,.05);"><i class="bi bi-shield-lock-fill"></i></div>
+              <div>
+                <div class="about-goal-title">Keamanan Akses</div>
+                <div class="about-goal-desc">Sistem login berlapis untuk memastikan hanya tim redaksi dan admin yang dapat masuk.</div>
+              </div>
+            </div>
+            <div class="about-goal-item">
+              <div class="about-goal-icon" style="background:#fff; color:var(--accent3); box-shadow: 0 4px 15px rgba(0,0,0,.05);"><i class="bi bi-sliders"></i></div>
+              <div>
+                <div class="about-goal-title">Fleksibilitas</div>
+                <div class="about-goal-desc">Admin dapat menambah atau menghapus portal sumber RSS berita secara dinamis.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12" id="nav-flow">
+        <div class="clean-section">
+          <h5 class="clean-section-title"><i class="bi bi-map-fill" style="color:var(--accent3); background:rgba(245,166,35,.1)"></i>Alur Penggunaan Sistem</h5>
+          <div class="about-flow mt-5">
+            <div class="about-flow-step">
+              <div class="afs-num">1</div>
+              <div class="afs-icon"><i class="bi bi-person-badge"></i></div>
+              <div class="afs-title">Login</div>
+              <div class="afs-desc">Masuk menggunakan kredensial yang telah dikonfigurasi.</div>
+            </div>
+            <div class="about-flow-arrow"><i class="bi bi-chevron-right"></i></div>
+            <div class="about-flow-step">
+              <div class="afs-num">2</div>
+              <div class="afs-icon"><i class="bi bi-eye"></i></div>
+              <div class="afs-title">Monitor Dashboard</div>
+              <div class="afs-desc">Pantau status dan kecepatan update portal berita secara real-time.</div>
+            </div>
+            <div class="about-flow-arrow"><i class="bi bi-chevron-right"></i></div>
+            <div class="about-flow-step">
+              <div class="afs-num">3</div>
+              <div class="afs-icon"><i class="bi bi-broadcast"></i></div>
+              <div class="afs-title">RTX Generator</div>
+              <div class="afs-desc">Pilih portal, tarik berita, lalu algoritma akan memfilter judul yang layak.</div>
+            </div>
+            <div class="about-flow-arrow"><i class="bi bi-chevron-right"></i></div>
+            <div class="about-flow-step">
+              <div class="afs-num">4</div>
+              <div class="afs-icon"><i class="bi bi-download"></i></div>
+              <div class="afs-title">Unduh Naskah</div>
+              <div class="afs-desc">Naskah RTX yang telah disusun otomatis siap diunduh dalam format .txt.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<div id="loginGate" class="login-gate" style="display:none">
+  <div class="login-card-custom">
+    <div class="login-card-header">
+      <button id="btnCloseLogin" class="btn-close-login" title="Tutup"><i class="bi bi-x-lg"></i></button>
+      <img src="/static/logo usm tv.jpeg" alt="Logo Sistem">
+      <h2>USM TV</h2>
+      <p>Sistem Informasi & Produksi Konten Running Text Berita</p>
+    </div>
+    <div class="login-card-body">
+      <div id="gateAlert" class="login-alert" style="display:none"></div>
+      
+      <div class="login-input-group">
+        <label>USERNAME</label>
+        <div class="input-with-icon" style="position: relative; width: 100%; display: flex; align-items: center;">
+          <i class="bi bi-person" style="position: absolute; left: 14px; color: #6B7280; font-size: 1.05rem; z-index: 5; pointer-events: none;"></i>
+          <input type="text" id="gateUsername" class="yellow-input" placeholder="Masukkan username" style="width: 100%; padding-left: 40px; z-index: 1;" />
+        </div>
+      </div>
+      
+      <div class="login-input-group">
+        <label>PASSWORD</label>
+        <div class="input-with-icon" style="position: relative; width: 100%; display: flex; align-items: center;">
+          <i class="bi bi-lock" style="position: absolute; left: 14px; color: #6B7280; font-size: 1.05rem; z-index: 5; pointer-events: none;"></i>
+          <input type="password" id="gatePassword" class="yellow-input" placeholder="••••••••" style="width: 100%; padding-left: 40px; padding-right: 45px; z-index: 1;" />
+          <button type="button" id="gateTogglePw" style="position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: transparent; border: none; cursor: pointer; z-index: 10; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0;">
+            <i class="bi bi-eye-slash" style="font-size: 1.1rem; color: #6B7280; pointer-events: none;"></i>
+          </button>
+        </div>
+      </div>
+      
+      <button id="gateLoginBtn" class="btn-login-blue">
+        <span id="gateBtnText"><i class="bi bi-box-arrow-in-right"></i> Masuk ke Dashboard</span>
+        <span id="gateBtnLoading" style="display:none"><span class="spinner-border spinner-border-sm me-2"></span>Memverifikasi…</span>
+      </button>
+      <div class="login-footer"><p><i class="bi bi-shield-check me-1"></i> Akses sistem dilindungi enkripsi</p></div>
+    </div>
+  </div>
+</div>
+
+<div id="dashboardWrap" style="display:none; width:100%; min-height:100vh;">
+<aside id="sidebar" class="sidebar">
+  <div class="sidebar-header">
+    <div class="brand">
+      <img src="/static/logo usm tv.jpeg" alt="Logo Sistem" class="brand-img" style="mix-blend-mode: multiply;">
+      <div class="brand-name">USM TV<span></span></div>
+    </div>
+    <button id="sidebarClose" class="btn-ghost d-lg-none"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="sidebar-section-label">Navigasi Utama</div>
+  <nav class="sidebar-nav">
+    <a href="#hero" class="nav-link-item active" data-section="hero"><i class="bi bi-grid-fill"></i><span>Dashboard Monitor</span></a>
+    <a href="#section-cards" class="nav-link-item" data-section="section-cards"><i class="bi bi-rss-fill"></i><span>Aktivitas Terkini</span></a>
+    <a href="#section-charts" class="nav-link-item" data-section="section-charts"><i class="bi bi-bar-chart-line-fill"></i><span>Grafik & Peringkat</span></a>
+    <a href="#section-table" class="nav-link-item" data-section="section-table"><i class="bi bi-table"></i><span>Tabel Data Lengkap</span></a>
+  </nav>
+  <div class="sidebar-section-label">Kontrol Sistem</div>
+  <nav class="sidebar-nav">
+    <a href="#section-rtx" class="nav-link-item" data-section="section-rtx"><i class="bi bi-broadcast"></i><span>RTX Generator</span></a>
+    <a href="#" class="nav-link-item" id="sidebarAdminBtn" style="display: none;"><i class="bi bi-shield-lock-fill"></i><span>Mode Admin</span></a>
+    <a href="#" class="nav-link-item" id="sidebarLogoutBtn" style="color:var(--danger)"><i class="bi bi-box-arrow-left"></i><span>Keluar Sistem</span></a>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="sidebar-user" id="sidebarProfileBtn" style="cursor: pointer; transition: background 0.2s; padding: 8px; border-radius: 8px; margin: -8px;">
+      <img src="/static/owl.png" alt="Avatar" class="user-avatar-img" style="mix-blend-mode: multiply;">
+      <div class="user-info">
+        <div class="user-name" id="sidebarUserName">Tim Redaksi</div>
+        <div class="user-role" id="sidebarUserRole">—</div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+<main id="mainContent" class="main-content">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="sidebarToggle" class="btn-ghost d-lg-none me-2"><i class="bi bi-list fs-4"></i></button>
+      <div class="breadcrumb-area"><span class="breadcrumb-root">Sistem Redaksi</span><i class="bi bi-chevron-right"></i><span class="breadcrumb-current">Dashboard Monitor</span></div>
+    </div>
+    <div class="topbar-center"><div class="live-clock" id="liveClock">—</div></div>
+    <div class="topbar-right">
+      <button class="btn-topbar" id="refreshBtn" title="Refresh Data"><i class="bi bi-arrow-clockwise" id="refreshIcon"></i></button>
+      <div id="loggedInArea">
+        <div class="admin-badge"><i class="bi bi-shield-check-fill me-1"></i><span id="adminBadgeName">—</span><button class="btn-logout-inline ms-2" id="topbarLogoutBtn" title="Logout"><i class="bi bi-box-arrow-right"></i></button></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="hero" class="hero-section">
+    <div class="hero-glow hero-glow--red"></div>
+    <div class="hero-glow hero-glow--blue"></div>
+    <div class="hero-left">
+      <div class="hero-eyebrow"><span class="live-dot"></span> Live Monitor</div>
+      <h1 class="hero-title">Statistik Aktivitas<br><span class="hero-accent">Portal Berita</span></h1>
+      <p class="hero-sub">Pantau frekuensi update data real-time dari seluruh sumber portal berita.</p>
+      <div class="hero-actions">
+        <button class="btn-primary-custom" id="heroRefreshBtn"><i class="bi bi-arrow-clockwise me-2"></i>Perbarui Data</button>
+        <a href="#section-rtx" class="btn-secondary-custom"><i class="bi bi-broadcast me-2"></i>Tarik RTX</a>
+      </div>
+    </div>
+    <div class="hero-stats-grid">
+      <div class="hero-stat-card"><div class="hsc-icon" style="color:#3a8ef6"><i class="bi bi-rss-fill"></i></div><div class="hsc-value" id="heroPortals">—</div><div class="hsc-label">Portal Terdaftar</div></div>
+      <div class="hero-stat-card"><div class="hsc-icon" style="color:#22c55e"><i class="bi bi-calendar-event"></i></div><div class="hsc-value hsc-value--sm" id="heroDate">—</div><div class="hsc-label">Tanggal Pembaruan</div></div>
+    </div>
+  </section>
+
+  <section id="section-cards" class="content-section">
+    <div class="section-header">
+      <div><h2 class="section-title"><i class="bi bi-rss-fill me-2"></i>Ringkasan Aktivitas Terkini</h2><p class="section-sub">Durasi waktu sejak pembaruan terakhir di setiap portal berita</p></div>
+      <span class="badge-live"><span class="pulse-dot"></span>Live</span>
+    </div>
+    <div id="cardsSkeleton" class="row g-3">
+      <div class="col-6 col-md-4 col-xl-3"><div class="skeleton-card"></div></div><div class="col-6 col-md-4 col-xl-3"><div class="skeleton-card"></div></div>
+      <div class="col-6 col-md-4 col-xl-3"><div class="skeleton-card"></div></div><div class="col-6 col-md-4 col-xl-3"><div class="skeleton-card"></div></div>
+    </div>
+    <div id="cardsContainer" class="row g-3" style="display:none"></div>
+  </section>
+
+  <section id="section-charts" class="content-section">
+    <div class="section-header"><div><h2 class="section-title"><i class="bi bi-bar-chart-line-fill me-2"></i>Grafik Kecepatan Rilis</h2><p class="section-sub">Visualisasi data kecepatan pembaruan portal berita</p></div></div>
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="chart-card"><div class="chart-card-top"><div><h5 class="chart-title">Rata-Rata Waktu Rilis</h5><small class="chart-sub">Diagram batang durasi update antar artikel.</small></div></div><div class="chart-body"><canvas id="barChart"></canvas></div></div>
+      </div>
+      <div class="col-lg-5">
+        <div class="chart-card"><div class="chart-card-top"><div><h5 class="chart-title">Perbandingan Update</h5><small class="chart-sub">Grafik keterlambatan antar portal berita.</small></div></div><div class="chart-body chart-body--donut"><canvas id="donutChart"></canvas></div><div id="donutLegend" class="donut-legend-grid"></div></div>
+      </div>
+    </div>
+    <div class="row g-4 mt-0">
+      <div class="col-12"><div class="chart-card"><div class="chart-card-top"><div><h5 class="chart-title"><i class="bi bi-stopwatch me-2"></i>Top 5 Portal Paling Update</h5><small class="chart-sub">Urutan peringkat diukur berdasarkan durasi update rata-rata tercepat</small></div></div><div id="top5Container" class="top5-list"></div></div></div>
+    </div>
+  </section>
+
+  <section id="section-table" class="content-section mb-4">
+    <div class="chart-card">
+      <div class="chart-card-top flex-wrap gap-3">
+        <div><h5 class="chart-title"><i class="bi bi-table me-2"></i>Log Pemantauan Sumber Berita</h5><small class="chart-sub">Detail data durasi update portal dan matriks status keaktifan feed</small></div>
+        <div class="search-wrap"><i class="bi bi-search search-icon"></i><input type="text" id="tableSearch" class="search-input" placeholder="Cari portal..." /></div>
+      </div>
+      <div class="table-responsive mt-3">
+        <table class="stat-table" id="mainTable">
+          <thead><tr><th>Rank</th><th>Portal Berita</th><th>Rata-rata Rilis</th><th>Update Terakhir</th><th>Status</th></tr></thead>
+          <tbody id="tableBody"><tr><td colspan="5" class="text-center py-5" style="color:var(--muted)">Memuat data pemantauan real-time...</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="section-rtx" class="content-section mb-4">
+    <div class="chart-card">
+      <div class="section-header mb-4"><div><h2 class="section-title"><i class="bi bi-broadcast me-2"></i>RTX Generator</h2><p class="section-sub">Tarik, seleksi, dan unduh naskah Running Text</p></div></div>
+      <div class="d-flex flex-wrap gap-2 mb-4"><select id="rtxPortalSelect" class="search-input" style="width: 250px; background: var(--bg3);"><option value="">-- Pilih Portal --</option><option value="Acak (Campuran)">Acak (Campuran)</option></select><button id="btnFetchRtx" class="btn-login-submit" style="width: auto; margin-top: 0; padding: 7px 20px;"><i class="bi bi-cloud-arrow-down-fill me-2"></i>Tarik Berita</button></div>
+      <div id="rtxLoading" style="display:none;" class="text-center py-4"><span class="spinner-border spinner-border-sm text-primary me-2"></span>Menarik data berita...</div>
+      <div id="rtxNewsContainer" class="d-flex flex-column gap-2 mb-4"></div>
+      <div id="rtxResultContainer" style="display:none; background: var(--bg3); padding: 20px; border-radius: 12px;"><h6 style="font-family: var(--font-d); font-weight: 800; margin-bottom: 12px;">Naskah Akhir RTX</h6><textarea id="rtxFinalText" class="form-input mb-3" rows="5" readonly style="font-family: monospace; resize: vertical;"></textarea><button id="btnDownloadRtx" class="btn-login-submit" style="width: auto; margin-top: 0; padding: 10px 24px;"><i class="bi bi-download me-2"></i>Unduh Naskah (.txt)</button></div>
+    </div>
+  </section>
+  <footer class="dash-footer"><span></span><span></span></footer>
+</main>
+</div>
+
+<div id="adminPanelOverlay" class="modal-overlay">
+  <div class="admin-modal admin-modal--wide">
+    <div class="modal-header-custom">
+      <div class="modal-brand"><img src="/static/logo usm tv.jpeg" alt="Logo Sistem" class="modal-img"><div><div class="modal-title-text">Panel Admin</div><div class="modal-subtitle">Manajemen Portal & Akun Pengguna</div></div></div>
+      <button class="btn-ghost" id="closeAdminPanel"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="admin-tab-nav"><button class="admin-tab-btn active" data-tab="portals"><i class="bi bi-rss-fill me-2"></i>Portal RSS</button><button class="admin-tab-btn" data-tab="users"><i class="bi bi-people-fill me-2"></i>Akun Pengguna</button></div>
+    <div class="modal-body-custom">
+      <div id="adminTabPortals" class="admin-tab-content active">
+        <div id="adminAlert" class="login-alert" style="display:none"></div>
+        <div class="admin-form-row mb-3"><input type="text" id="adminPortalName" class="form-input" placeholder="Nama portal (mis: kompas)" /><input type="text" id="adminPortalUrl"  class="form-input" placeholder="URL RSS xml" /><button class="btn-login-submit" style="width:auto; padding:10px 20px; white-space:nowrap" id="adminAddBtn"><i class="bi bi-plus-lg me-1"></i>Tambah</button></div>
+        <h6 class="admin-list-header">Daftar Portal Terdaftar</h6><div id="adminPortalList"></div>
+      </div>
+      <div id="adminTabUsers" class="admin-tab-content">
+        <div id="adminUserAlert" class="login-alert" style="display:none"></div>
+        <div class="admin-user-form">
+          <h6 class="admin-list-header"><i class="bi bi-person-plus-fill me-2"></i>Buat Akun Baru</h6>
+          <div class="row g-2 mb-3">
+            <div class="col-sm-6"><input type="text" id="newUsername" class="form-input" placeholder="Username" style="padding-left:14px" /></div>
+            <div class="col-sm-6"><input type="text" id="newFullName" class="form-input" placeholder="Nama Lengkap" style="padding-left:14px" /></div>
+            
+            <div class="col-sm-6">
+              <div class="input-wrap" style="position: relative; width: 100%; display: flex; align-items: center;">
+                <input type="password" id="newPassword" class="form-input" placeholder="Password" style="width: 100%; padding-left:14px; padding-right:45px; z-index: 1;" />
+                <button type="button" class="btn-toggle-pw" id="newPwToggle" style="position: absolute; right:8px; top: 50%; transform: translateY(-50%); background: transparent; border: none; cursor: pointer; z-index: 10; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0;">
+                  <i class="bi bi-eye-slash" id="newPwEye" style="pointer-events: none;"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-sm-6"><select id="newRole" class="form-input" style="padding-left:14px;"><option value="redaksi">Tim Redaksi</option><option value="admin">Administrator</option></select></div>
+            <div class="col-12"><button class="btn-login-submit" style="padding:10px 24px; width:auto" id="createUserBtn"><i class="bi bi-person-plus-fill me-2"></i>Buat Akun</button></div>
+          </div>
+        </div>
+        <h6 class="admin-list-header mt-2"><i class="bi bi-people-fill me-2"></i>Daftar Akun Aktif</h6><div id="adminUserList"><div class="text-center py-3" style="color:var(--muted)">Memuat...</div></div>
+        <div id="resetPwForm" class="reset-pw-box" style="display:none">
+          <div class="admin-list-header mb-2"><i class="bi bi-key-fill me-2"></i>Reset Password — <span id="resetPwUsername"></span></div>
+          <div class="d-flex gap-2 flex-wrap"><input type="password" id="resetPwInput" class="form-input" placeholder="Password baru" style="padding-left:14px; flex:1;" /><button class="btn-login-submit" style="width:auto; padding:10px 18px" id="resetPwSubmit">Simpan</button><button class="btn-del" style="padding:10px 14px" id="resetPwCancel">Batal</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="userProfileOverlay" class="modal-overlay">
+  <div class="admin-modal" style="max-width: 400px;">
+    <div class="modal-header-custom">
+      <div class="modal-brand">
+        <img src="/static/owl.png" alt="Avatar" class="modal-img" style="border-radius: 50%; background: var(--bg3); padding: 4px; object-fit: contain;">
+        <div>
+          <div class="modal-title-text">Profil <span>Pengguna</span></div>
+          <div class="modal-subtitle">Ubah kata sandi akunmu</div>
+        </div>
+      </div>
+      <button class="btn-ghost" id="closeUserProfile"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="modal-body-custom">
+      <div id="userProfileAlert" class="login-alert" style="display:none"></div>
+      
+      <div class="mb-3">
+        <label style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-bottom: 6px;">PASSWORD SAAT INI</label>
+        <div style="position: relative; width: 100%; display: flex; align-items: center;">
+          <input type="password" id="profileOldPw" class="form-input" placeholder="Masukkan password lama" style="width: 100%; padding-left: 14px; padding-right: 45px; z-index: 1;" />
+          <button type="button" class="btn-toggle-pw" id="toggleOldPw" style="position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: transparent; border: none; cursor: pointer; z-index: 10; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0;">
+            <i class="bi bi-eye-slash" style="color: var(--muted); pointer-events: none;"></i>
+          </button>
+        </div>
+      </div>
+      
+      <div class="mb-4">
+        <label style="display: block; font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-bottom: 6px;">PASSWORD BARU</label>
+        <div style="position: relative; width: 100%; display: flex; align-items: center;">
+          <input type="password" id="profileNewPw" class="form-input" placeholder="Minimal 6 karakter" style="width: 100%; padding-left: 14px; padding-right: 45px; z-index: 1;" />
+          <button type="button" class="btn-toggle-pw" id="toggleNewPw" style="position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: transparent; border: none; cursor: pointer; z-index: 10; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0;">
+            <i class="bi bi-eye-slash" style="color: var(--muted); pointer-events: none;"></i>
+          </button>
+        </div>
+      </div>
+      
+      <button class="btn-login-submit" id="btnSaveProfile"><i class="bi bi-shield-lock-fill me-2"></i>Simpan Password Baru</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

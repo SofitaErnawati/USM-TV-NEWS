@@ -1,0 +1,20 @@
+{
+    "admin": {
+        "password": "77af8922d2f419bca043886cb88078ef42d943d32c2332a49ad8461bb1139d8b",
+        "role": "admin",
+        "full_name": "Administrator",
+        "created_at": "sistem"
+    },
+    "sofita": {
+        "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "role": "redaksi",
+        "full_name": "Sofita Ernawati",
+        "created_at": "19 May 2026"
+    },
+    "retno": {
+        "password": "e606e38b0d8c19b24cf0ee3808183162ea7cd63ff7912dbb22b5e803286b4446",
+        "role": "redaksi",
+        "full_name": "Agustyningtyas",
+        "created_at": "23 Jun 2026"
+    }
+}
